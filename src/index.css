@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-slate-800;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-all duration-300 shadow-md hover:shadow-lg active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-lg transition-all duration-300 shadow-sm active:scale-95;
+  }
+
+  .table-container {
+    @apply overflow-x-auto rounded-xl border border-slate-200 shadow-sm bg-white;
+  }
+
+  .table-row {
+    @apply transition-all duration-200 border-b border-slate-100 last:border-0 hover:bg-indigo-50/50 cursor-pointer;
+  }
+
+  .header-gradient {
+    @apply bg-gradient-to-br from-indigo-700 via-indigo-600 to-purple-600 text-white;
+  }
+}
